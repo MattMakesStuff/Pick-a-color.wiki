@@ -63,3 +63,10 @@ When I doubleclick index.html on my computer, the url that comes up in chrome is
 I can change the hostname, or ip address the webpage is sending the color data to, by adding "#192.168.1.104" to the url, and hitting "enter". Example:
 
     file:///C:/Users/username/Downloads/Pick-a-color-master/website/index.html#192.168.1.104
+
+**Public Demo**
+I've also uploaded a copy of the website [Here](http://mattmakesstuff.x10host.com/) that you can use
+
+You can change the ip or hostname of your raspberrypi the same way (If your raspberrypi's ip is 192.168.1.104) 
+
+[Use this link](http://mattmakesstuff.x10host.com/#192.168.1.104)
