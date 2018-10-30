@@ -70,3 +70,5 @@ I've also uploaded a copy of the website [Here](http://mattmakesstuff.x10host.co
 You can change the ip or hostname of your raspberrypi the same way (If your raspberrypi's ip is 192.168.1.104) 
 
 [Use this link](http://mattmakesstuff.x10host.com/#192.168.1.104)
+
+You can also use [this link](http://mattmakesstuff.x10host.com/redir/) to automatically change the rasbpyerrypi hostname/ip
