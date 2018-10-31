@@ -1,6 +1,6 @@
 **Setup Raspbian**
 
-Install Raspbian OS (Download [here](https://www.raspberrypi.org/downloads/raspbian/) ) onto sd card 
+Install Raspbian OS (Download [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/) ) onto sd card 
 Installation instructions: [https://www.raspberrypi.org/documentation/installation/installing-images/README.md](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
 **Install neopixel library**
