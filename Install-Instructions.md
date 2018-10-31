@@ -19,7 +19,6 @@ Installation instructions: [https://www.raspberrypi.org/documentation/installati
 
     cd /home/pi/
     wget https://raw.githubusercontent.com/MattMakesStuff/Pick-a-color/master/python/color_server.py
-    wget https://raw.githubusercontent.com/MattMakesStuff/Pick-a-color/master/color_server_runner.sh
 
 **Start python script manually**
 
@@ -28,7 +27,7 @@ Installation instructions: [https://www.raspberrypi.org/documentation/installati
 **Public Demo**
 I've also uploaded a copy of the website Here: [http://mattmakesstuff.x10host.com/](http://mattmakesstuff.x10host.com/) that you can use
 
-You can change the ip or hostname of your raspberrypi the same way (If your raspberrypi's ip is 192.168.1.104) 
+You can change the ip or hostname of your raspberrypi by adding #ipaddress to the end of the url (If your raspberrypi's ip is 192.168.1.104) 
 
 [http://mattmakesstuff.x10host.com/#192.168.1.104](http://mattmakesstuff.x10host.com/#192.168.1.104)
 
