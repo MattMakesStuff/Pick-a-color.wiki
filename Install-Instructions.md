@@ -34,4 +34,4 @@ You can change the ip or hostname of your raspberrypi the same way (If your rasp
 
 You can also use this link [http://mattmakesstuff.x10host.com/redir/](http://mattmakesstuff.x10host.com/redir/) to automatically change the rasbpyerrypi hostname/ip
 
-Additional customizations
+[[Additional customization's|Additional-customization's]]
