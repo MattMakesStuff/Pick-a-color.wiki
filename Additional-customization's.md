@@ -1,5 +1,10 @@
 **Set python script to start on boot**
 
+Download runner script
+
+    cd /home/pi
+    wget https://raw.githubusercontent.com/MattMakesStuff/Pick-a-color/master/color_server_runner.sh
+
 Edit /etc/rc.local
 
     sudo nano /etc/rc.local
